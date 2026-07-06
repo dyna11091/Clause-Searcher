@@ -37,6 +37,20 @@ run.bat
 python -m pip install -r requirements.txt
 ```
 
+## 打包 EXE
+
+先完成依赖安装，然后双击：
+
+```bat
+build.bat
+```
+
+打包完成后，程序位于：
+
+```text
+dist\clause-searcher.exe
+```
+
 ## 说明
 
 PDF 目前依赖文本抽取。如果 PDF 是扫描图片，可能需要后续增加 OCR 才能搜索图片里的文字。
